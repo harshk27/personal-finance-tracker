@@ -1,0 +1,33 @@
+date,amount,category,description
+01-05-2026,2500,Income,Salary
+02-05-2026,120,Expence,Groceries
+03-05-2026,45,Expence,Internet bill
+04-05-2026,300,Income,Freelance work
+05-05-2026,80,Expence,Electricity bill
+06-05-2026,60,Expence,Transport
+07-05-2026,500,Income,Bonus
+08-05-2026,150,Expence,Shopping
+09-05-2026,700,Expence,Rent
+10-05-2026,95,Expence,Restaurant
+11-05-2026,250,Income,Part-time work
+12-05-2026,40,Expence,Mobile recharge
+13-05-2026,35,Expence,Coffee
+14-05-2026,220,Expence,Clothes
+15-05-2026,1000,Income,Project payment
+16-05-2026,55,Expence,Fuel
+17-05-2026,30,Expence,Snacks
+18-05-2026,180,Expence,Medical
+19-05-2026,400,Income,Gift received
+20-05-2026,75,Expence,Books
+21-05-2026,65,Expence,Taxi
+22-05-2026,90,Expence,Groceries
+23-05-2026,150,Income,Cashback
+24-05-2026,110,Expence,Utilities
+25-05-2026,85,Expence,Internet
+26-05-2026,600,Expence,Rent
+27-05-2026,320,Income,Freelance work
+28-05-2026,45,Expence,Food
+29-05-2026,70,Expence,Transport
+30-05-2026,200,Expence,Shopping
+31-05-2026,2800,Income,Salary
+09-08-2025,1000.0,Income,Bonus
